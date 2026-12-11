@@ -1,0 +1,17 @@
+# Supabase pauses free projects after a week without activity.
+# This job reads from the reviews table every two days so the database stays awake.
+name: Keep Supabase awake
+
+on:
+  schedule:
+    - cron: "17 6 */2 * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read from the reviews table
+        run: |
+          curl -fsS "https://dsgteoenegwzppuscwes.supabase.co/rest/v1/reviews?select=id&limit=1" \
+            -H "apikey: sb_publishable_JhFu6hlXka486x6Vajz2fQ_A9zg0prN" > /dev/null
