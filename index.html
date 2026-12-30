@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Yassine Hzemi · AI &amp; Data Engineer</title>
+  <meta name="description" content="Yassine Hzemi, AI & Data Engineer in Tunis. I design agentic and multi-agent systems, RAG pipelines and data platforms that turn plain-language requests into finished work.">
+  <meta name="author" content="Yassine Hzemi">
+  <meta name="theme-color" content="#0A0C0F">
+  <link rel="canonical" href="https://yassine-hzemi.github.io/">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Yassine Hzemi · AI & Data Engineer">
+  <meta property="og:description" content="Agentic and multi-agent systems, RAG pipelines and data platforms that turn requests into finished work.">
+  <meta property="og:url" content="https://yassine-hzemi.github.io/">
+  <meta property="og:image" content="https://yassine-hzemi.github.io/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Yassine Hzemi · AI & Data Engineer">
+  <meta name="twitter:description" content="Agentic and multi-agent systems, RAG pipelines and data platforms.">
+  <meta name="twitter:image" content="https://yassine-hzemi.github.io/assets/img/og-image.png">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/chakra-petch-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css?v=2026-12-11a">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Yassine Hzemi",
+    "jobTitle": "AI & Data Engineer",
+    "url": "https://yassine-hzemi.github.io/",
+    "image": "https://yassine-hzemi.github.io/assets/img/yassine-hzemi.jpg",
+    "email": "mailto:Hzemi.Yassine@outlook.com",
+    "worksFor": { "@type": "Organization", "name": "Qualipro by Imagine Human" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Tunis", "addressCountry": "TN" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Central University" },
+    "knowsAbout": ["Agentic AI", "Multi-agent systems", "Retrieval-augmented generation", "Model Context Protocol", "Data engineering", "Power BI", ".NET", "Python"],
+    "sameAs": ["https://www.linkedin.com/in/yassine-hzemi/", "https://github.com/Yassine-Hzemi"]
+  }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M4 9h3.5v11H4zM5.75 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM9.5 9h3.4v1.6c.5-.9 1.7-1.9 3.6-1.9 3.6 0 4.3 2.3 4.3 5.4V20h-3.5v-5.2c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V20H9.5z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/><path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></symbol>
+  </defs>
+</svg>
+
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Yassine Hzemi, back to top"><span class="dia"></span>Yassine Hzemi <span class="tag">/ ai &amp; data</span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav class="nav-menu" id="menu" aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li id="nav-reviews" hidden><a href="#reviews">Reviews</a></li>
+        <li class="nav-cta"><a class="btn btn-ghost btn-sm" href="#contact">Hire me</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="badges reveal">
+        <span class="badge live"><span class="pulse-dot"></span>Building agentic AI systems</span>
+        <a class="badge hire" href="#contact"><span class="dia-b"></span>Open to freelance work</a>
+        <span class="badge"><span class="amber-dot"></span>Eng. degree · Data Science &amp; AI</span>
+      </div>
+      <div class="bar reveal"></div>
+      <h1 class="reveal"><span class="hi">Hi, I'm</span>Yassine Hzemi</h1>
+      <p class="role-line reveal" aria-label="AI and Data Engineer">
+        <span class="k">$ role =</span> <span class="v" id="typed">"AI &amp; Data Engineer"</span><span class="caret" aria-hidden="true"></span>
+      </p>
+      <p class="hero-tag reveal">I design agentic and multi-agent systems, RAG pipelines and data platforms that turn a plain-language request into a concrete result.</p>
+      <div class="hero-cta reveal">
+        <a class="btn btn-primary" href="#projects">View my work <svg><use href="#i-arrow"/></svg></a>
+        <details class="cv-dl">
+          <summary class="btn btn-ghost">Download CV <svg><use href="#i-download"/></svg><svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+          <div class="cv-menu hud panel">
+            <span class="cv-menu-label">Choose a language</span>
+            <a href="assets/cv/CV_Yassine_Hzemi_EN.pdf" download="CV_Yassine_Hzemi_EN.pdf" hreflang="en" type="application/pdf"><span class="cv-code">EN</span><span class="cv-name">English</span><svg aria-hidden="true"><use href="#i-download"/></svg></a>
+            <a href="assets/cv/CV_Yassine_Hzemi_FR.pdf" download="CV_Yassine_Hzemi_FR.pdf" hreflang="fr" type="application/pdf"><span class="cv-code">FR</span><span class="cv-name">French</span><svg aria-hidden="true"><use href="#i-download"/></svg></a>
+          </div>
+        </details>
+      </div>
+      <div class="stats reveal" aria-label="At a glance">
+        <div class="stat"><b><span data-count="6">6</span></b><span>AI systems built</span></div>
+        <div class="stat"><b><span data-count="5">5</span></b><span>companies</span></div>
+        <div class="stat"><b><span data-count="7">7</span></b><span>certifications</span></div>
+        <div class="stat"><b><span data-count="5">5</span><span class="u">x</span></b><span>faster repeat syncs</span></div>
+      </div>
+    </div>
+
+    <div class="portrait-wrap reveal">
+      <div class="portrait hud panel">
+        <div class="ph">
+          <span class="scan" aria-hidden="true"></span>
+          <picture>
+            <source srcset="assets/img/yassine-hzemi.webp" type="image/webp">
+            <img src="assets/img/yassine-hzemi.jpg" width="480" height="480" alt="Portrait of Yassine Hzemi" fetchpriority="high">
+          </picture>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="bar"></div>
+      <span class="label">about me</span>
+      <h2 class="h2">Who I am</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>I'm Yassine Hzemi, an AI and data engineer in Tunis. I build AI agents that turn a request written in plain language into a finished result, and I see them through from prototype to production. I'm rigorous, I learn quickly, and I commit fully to the projects I take on.</p>
+        <p>Most of my work is agentic AI. That means multi-agent systems where each agent has its own job (planning, retrieval, calling tools or checking another agent's output), RAG pipelines that answer from live business data, and the data platforms and safeguards those systems depend on.</p>
+        <p>I have an engineering degree in Computer Engineering, with a specialisation in Data Science and AI. Before AI, I built web applications with Java, Spring Boot, Angular and Node.js. I hold AI features to the same standard as that code, so they get tests, typed outputs and proper access control.</p>
+        <div class="chips">
+          <span class="chip accent">Agentic AI</span>
+          <span class="chip">Multi-agent systems</span>
+          <span class="chip">RAG</span>
+          <span class="chip">MCP</span>
+          <span class="chip">.NET · Python</span>
+          <span class="chip">Power BI</span>
+          <span class="chip">Tunis, Tunisia</span>
+        </div>
+      </div>
+      <aside class="facts panel hud reveal" aria-label="Quick facts">
+        <h3>// quick facts</h3>
+        <div class="fact"><span class="dia-b"></span><div><b>AI &amp; Data Engineer</b><span>What I do</span></div></div>
+        <div class="fact"><span class="dia-b"></span><div><b>Agentic systems, RAG, data platforms</b><span>Current focus</span></div></div>
+        <div class="fact"><span class="dia-b"></span><div><b>Engineering degree, Computer Engineering</b><span>Data Science &amp; AI · Central University · 2026</span></div></div>
+        <div class="fact"><span class="dia-b"></span><div><b>Tunis, Tunisia</b><span>Based in</span></div></div>
+        <div class="fact"><span class="dia-b"></span><div style="width:100%">
+          <div class="lang"><b>Arabic</b><em>native</em></div>
+          <div class="lang"><b>French</b><em>professional</em></div>
+          <div class="lang"><b>English</b><em>professional</em></div>
+        </div></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="bar"></div>
+      <span class="label">tech stack</span>
+      <h2 class="h2">Toolbox</h2>
+      <p class="lede">Grouped by the part of the system I use them for.</p>
+    </div>
+    <div class="skills-grid">
+      <article class="skill-card panel wide reveal">
+        <div class="ico"><svg><use href="#i-cpu"/></svg></div>
+        <h3>AI &amp; LLMs</h3>
+        <p>Agents, retrieval, and the checks that make LLM output safe to use in production.</p>
+        <div class="chips">
+          <span class="chip accent">Agentic &amp; multi-agent systems</span><span class="chip accent">RAG &amp; agentic RAG</span><span class="chip accent">MCP (Model Context Protocol)</span><span class="chip">Tool calling</span><span class="chip">Structured outputs (JSON Schema)</span><span class="chip">Prompt caching</span><span class="chip">LLM evaluation</span><span class="chip">LangChain</span><span class="chip">AI integration</span><span class="chip">Intelligent automation</span>
+        </div>
+      </article>
+      <article class="skill-card panel reveal">
+        <div class="ico"><svg><use href="#i-db"/></svg></div>
+        <h3>Data &amp; BI</h3>
+        <p>Getting data clean and into dashboards people use.</p>
+        <div class="chips">
+          <span class="chip">Data engineering</span><span class="chip">Python</span><span class="chip">PostgreSQL</span><span class="chip">SQL Server</span><span class="chip">MySQL</span><span class="chip">Power BI</span><span class="chip">Talend</span><span class="chip">R</span>
+        </div>
+      </article>
+      <article class="skill-card panel reveal">
+        <div class="ico"><svg><use href="#i-server"/></svg></div>
+        <h3>Backend</h3>
+        <p>The APIs and services that AI features run on.</p>
+        <div class="chips">
+          <span class="chip">C# / .NET</span><span class="chip">ASP.NET Core</span><span class="chip">Python (Flask)</span><span class="chip">Java (Spring Boot)</span><span class="chip">Node.js / Express</span><span class="chip">PHP</span><span class="chip">Go</span><span class="chip">C / C++</span>
+        </div>
+      </article>
+      <article class="skill-card panel reveal">
+        <div class="ico"><svg><use href="#i-layout"/></svg></div>
+        <h3>Frontend</h3>
+        <p>Interfaces that show LLM output while it's still being generated.</p>
+        <div class="chips">
+          <span class="chip">Angular</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">htmx</span><span class="chip">Alpine.js</span><span class="chip">Tailwind CSS</span><span class="chip">React</span><span class="chip">HTML / CSS</span><span class="chip">WordPress</span>
+        </div>
+      </article>
+      <article class="skill-card panel reveal">
+        <div class="ico"><svg><use href="#i-tool"/></svg></div>
+        <h3>Tooling</h3>
+        <p>What I use to build, test and deploy.</p>
+        <div class="chips">
+          <span class="chip">Git</span><span class="chip">GitLab CI</span><span class="chip">Docker</span><span class="chip">Nx</span><span class="chip">Playwright</span><span class="chip">pytest</span><span class="chip">n8n</span><span class="chip">Microsoft Graph</span><span class="chip">IIS</span>
+        </div>
+      </article>
+    </div>
+    <div class="soft panel reveal">
+      <span class="label">soft skills</span>
+      <span><span class="dia-b"></span>Observation</span>
+      <span><span class="dia-b"></span>Decision-making</span>
+      <span><span class="dia-b"></span>Communication</span>
+      <span><span class="dia-b"></span>Multitasking</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPROACH ============ -->
+<section id="approach">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="bar"></div>
+      <span class="label">how i build agentic systems</span>
+      <h2 class="h2">Agents with clear roles, checked before they answer</h2>
+      <p class="lede">Hover over or tap a principle to see which part of the pipeline it applies to.</p>
+    </div>
+    <div class="approach-grid">
+      <figure class="graph-card hud panel reveal" style="margin:0">
+        <svg viewBox="0 0 480 360" role="img" aria-labelledby="g-t">
+          <title id="g-t">Agent pipeline: a query goes to a planner, which fans out to a retriever (backed by a vector database) and tools (reached through MCP); both feed a writer, and a verifier checks the result before it is returned.</title>
+          <defs>
+            <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <line x1="238" y1="92" x2="238" y2="50" class="edge-dim"/>
+          <line x1="238" y1="268" x2="238" y2="310" class="edge-dim"/>
+          <path id="ge0" class="edge" d="M30,180 C80,180 80,180 130,180"/>
+          <path id="ge1" class="edge" d="M130,180 C184,180 184,108 238,108"/>
+          <path id="ge2" class="edge" d="M130,180 C184,180 184,252 238,252"/>
+          <path id="ge3" class="edge" d="M238,108 C292,108 292,180 346,180"/>
+          <path id="ge4" class="edge" d="M238,252 C292,252 292,180 346,180"/>
+          <path id="ge5" class="edge" d="M346,180 C391,180 391,180 436,180"/>
+          <path class="edge-dim" d="M436,198 C428,236 354,236 346,198"/>
+          <path class="edge" d="M451,180 L480,180"/>
+
+          <g data-node="query"><rect class="node dim" x="21" y="171" width="18" height="18" rx="4"/><text class="g-lbl" x="30" y="206" text-anchor="middle">query</text></g>
+          <g data-node="planner"><rect class="node" x="110" y="160" width="40" height="40" transform="rotate(45 130 180)" stroke-width="2"/><circle cx="130" cy="180" r="5" fill="#19F2D0" filter="url(#glow)"/><text class="g-lbl" x="130" y="222" text-anchor="middle">planner</text></g>
+          <g data-node="retriever"><rect class="node" x="223" y="93" width="30" height="30" rx="4"/><text class="g-lbl" x="238" y="140" text-anchor="middle">retriever</text></g>
+          <g data-node="tools"><rect class="node" x="223" y="237" width="30" height="30" rx="4"/><text class="g-lbl" x="238" y="284" text-anchor="middle">tools</text></g>
+          <g data-node="vdb"><rect class="node dim" x="230" y="34" width="16" height="16" rx="4"/><text class="g-lbl" x="238" y="24" text-anchor="middle">vector db</text></g>
+          <g data-node="mcp"><rect class="node dim" x="230" y="310" width="16" height="16" rx="4"/><text class="g-lbl" x="238" y="344" text-anchor="middle">MCP</text></g>
+          <g data-node="writer"><rect class="node" x="331" y="165" width="30" height="30" rx="4"/><text class="g-lbl" x="346" y="212" text-anchor="middle">writer</text></g>
+          <g data-node="verifier"><rect class="node" x="421" y="165" width="30" height="30" rx="4"/><text class="g-lbl" x="436" y="212" text-anchor="middle">verifier</text></g>
+
+          <g class="pulse">
+            <circle r="3" fill="#fff" filter="url(#glow)"><animateMotion dur="3.2s" begin="0s" repeatCount="indefinite"><mpath href="#ge0"/></animateMotion></circle>
+            <circle r="3" fill="#fff" filter="url(#glow)"><animateMotion dur="3.2s" begin="-1.6s" repeatCount="indefinite"><mpath href="#ge0"/></animateMotion></circle>
+            <circle r="3" fill="#fff" filter="url(#glow)"><animateMotion dur="3.2s" begin="-0.45s" repeatCount="indefinite"><mpath href="#ge1"/></animateMotion></circle>
+            <circle r="3" fill="#fff" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.05s" repeatCount="indefinite"><mpath href="#ge1"/></animateMotion></circle>
+            <circle r="3" fill="#fff" filter="url(#glow)"><animateMotion dur="3.2s" begin="-0.9s" repeatCount="indefinite"><mpath href="#ge2"/></animateMotion></circle>
+            <circle r="3" fill="#fff" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.5s" repeatCount="indefinite"><mpath href="#ge2"/></animateMotion></circle>
+            <circle r="3" fill="#fff" filter="url(#glow)"><animateMotion dur="3.2s" begin="-1.35s" repeatCount="indefinite"><mpath href="#ge3"/></animateMotion></circle>
+            <circle r="3" fill="#fff" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.95s" repeatCount="indefinite"><mpath href="#ge3"/></animateMotion></circle>
+            <circle r="3" fill="#fff" filter="url(#glow)"><animateMotion dur="3.2s" begin="-1.8s" repeatCount="indefinite"><mpath href="#ge4"/></animateMotion></circle>
+            <circle r="3" fill="#fff" filter="url(#glow)"><animateMotion dur="3.2s" begin="-3.4s" repeatCount="indefinite"><mpath href="#ge4"/></animateMotion></circle>
+            <circle r="3" fill="#fff" filter="url(#glow)"><animateMotion dur="3.2s" begin="-2.25s" repeatCount="indefinite"><mpath href="#ge5"/></animateMotion></circle>
+            <circle r="3" fill="#fff" filter="url(#glow)"><animateMotion dur="3.2s" begin="-3.85s" repeatCount="indefinite"><mpath href="#ge5"/></animateMotion></circle>
+          </g>
+        </svg>
+        <figcaption class="foot">query → planner → retriever + tools → writer → verifier ↺</figcaption>
+      </figure>
+
+      <div class="principles">
+        <article class="principle panel reveal" data-lights="planner retriever tools writer verifier">
+          <span class="n">01</span><h3>Agents with clear roles</h3>
+          <p>A planner breaks the request down. Specialised agents retrieve data, call tools or generate, and a verifier checks the result before anything is returned.</p>
+        </article>
+        <article class="principle panel reveal" data-lights="retriever vdb">
+          <span class="n">02</span><h3>Answers from real data</h3>
+          <p>RAG pulls context from live sources and vector search, so each answer is based on current data.</p>
+        </article>
+        <article class="principle panel reveal" data-lights="writer">
+          <span class="n">03</span><h3>Structured outputs</h3>
+          <p>Every generation follows a JSON schema built for the request, so the application can validate it and render it safely.</p>
+        </article>
+        <article class="principle panel reveal" data-lights="planner writer">
+          <span class="n">04</span><h3>The right model for each step</h3>
+          <p>A fast model routes and classifies, a stronger one generates, and prompt caching keeps long system prompts cheap.</p>
+        </article>
+        <article class="principle panel reveal" data-lights="tools mcp">
+          <span class="n">05</span><h3>Tools run with the user's permissions</h3>
+          <p>Agents reach data through MCP tools that use the signed-in user's own access rights.</p>
+        </article>
+        <article class="principle panel reveal" data-lights="verifier">
+          <span class="n">06</span><h3>A person checks the uncertain cases</h3>
+          <p>Confidence thresholds decide what runs automatically and what goes to a person for review.</p>
+        </article>
+        <article class="principle panel reveal" data-lights="query">
+          <span class="n">07</span><h3>Personal data stays out of prompts</h3>
+          <p>Personal data is removed or replaced before a prompt leaves the system.</p>
+        </article>
+        <article class="principle panel reveal" data-lights="verifier writer">
+          <span class="n">08</span><h3>Tested like any other code</h3>
+          <p>Unit tests, a mock model for repeatable runs, and Playwright end-to-end tests that include prompt injection and malformed input.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY ============ -->
+<section id="journey">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="bar"></div>
+      <span class="label">journey</span>
+      <h2 class="h2">Experience &amp; education</h2>
+    </div>
+    <div class="tabs reveal" role="group" aria-label="Filter journey" data-filter-group="journey">
+      <button class="tab" aria-pressed="true" data-f="all">All</button>
+      <button class="tab" aria-pressed="false" data-f="work">Work</button>
+      <button class="tab" aria-pressed="false" data-f="edu">Education</button>
+    </div>
+
+    <ol class="timeline">
+      <li class="tl-item now reveal" data-cat="work">
+        <span class="mk"></span>
+        <div class="tl-card panel">
+          <div class="tl-top"><span class="tl-type"><span class="pulse-dot"></span>Work · current</span><span class="tl-date">Oct 2026 → Present</span></div>
+          <h3>Technical Operational Excellence Specialist</h3>
+          <div class="tl-org">Qualipro® by Imagine Human <span>· Tunis, Tunisia</span></div>
+          <ul>
+            <li><b>Multi-agent generation service</b> (.NET 10, C#): turns a plain-language request into a form, audit checklist, document or action plan. A small model routes the request and a larger model generates JSON validated against a schema built for each request, streamed over SSE with prompt caching.</li>
+            <li><b>Agentic RAG assistant</b> over live business data: answers questions in plain language and builds dashboards through an agent loop that calls tools via MCP servers, always with the signed-in user's own permissions.</li>
+            <li><b>AI integration and automation</b>: a data-matching API between two systems (ASP.NET Core, SQL Server) that tries exact, fuzzy and cached matches before the LLM, has a second pass confirm each answer and made repeat syncs 5x faster; plus Outlook email triage (Flask, Microsoft Graph) with human review below a confidence threshold.</li>
+          </ul>
+          <div class="chips"><span class="chip">.NET 10</span><span class="chip">C#</span><span class="chip">Claude API</span><span class="chip">MCP</span><span class="chip">SSE</span><span class="chip">ASP.NET Core</span><span class="chip">SQL Server</span><span class="chip">Flask</span><span class="chip">Microsoft Graph</span></div>
+        </div>
+      </li>
+
+      <li class="tl-item reveal" data-cat="work">
+        <span class="mk"></span>
+        <div class="tl-card panel">
+          <div class="tl-top"><span class="tl-type">Internship</span><span class="tl-date">Mar 2026 → Jul 2026</span></div>
+          <h3>AI Engineer (Intern)</h3>
+          <div class="tl-org">Qualipro® by Imagine Human <span>· Tunis, Tunisia</span></div>
+          <ul>
+            <li>Developed an AI-driven data management platform that automates data cleaning, quality monitoring and analysis.</li>
+            <li>Designed AI agents that detect missing values, remove duplicates and automatically improve data quality.</li>
+            <li>Integrated a chatbot that queries databases in natural language, making data exploration easier for non-technical users.</li>
+            <li>Combined AI with BI tools to produce automated analyses and interactive dashboards.</li>
+          </ul>
+          <div class="chips"><span class="chip">Python</span><span class="chip">LangChain</span><span class="chip">PostgreSQL</span><span class="chip">Power BI</span></div>
+        </div>
+      </li>
+
+      <li class="tl-item edu reveal" data-cat="edu">
+        <span class="mk"></span>
+        <div class="tl-card panel">
+          <div class="tl-top"><span class="tl-type">Education</span><span class="tl-date">Sep 2023 → Jun 2026</span></div>
+          <h3>Engineering Degree in Computer Engineering (Data Science and AI)</h3>
+          <div class="tl-org">Central University <span>· Tunis, Tunisia</span></div>
+          <div class="chips"><span class="chip">Data Science</span><span class="chip">Artificial Intelligence</span></div>
+        </div>
+      </li>
+
+      <li class="tl-item reveal" data-cat="work">
+        <span class="mk"></span>
+        <div class="tl-card panel">
+          <div class="tl-top"><span class="tl-type">Internship</span><span class="tl-date">Jan 2024 → Mar 2024</span></div>
+          <h3>Backend Developer (Intern)</h3>
+          <div class="tl-org">Office National des Postes <span>· Tunis, Tunisia</span></div>
+          <ul>
+            <li>Developed the backend of a management system for a medical practice, with REST endpoints in Spring Boot.</li>
+            <li>Modelled and optimised the PostgreSQL database.</li>
+            <li>Set up a modular architecture that makes the project easier to maintain and extend, and helped improve backend performance and security.</li>
+          </ul>
+          <div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">PostgreSQL</span><span class="chip">REST</span></div>
+        </div>
+      </li>
+
+      <li class="tl-item reveal" data-cat="work">
+        <span class="mk"></span>
+        <div class="tl-card panel">
+          <div class="tl-top"><span class="tl-type">Internship</span><span class="tl-date">Feb 2023 → Jun 2023</span></div>
+          <h3>Final-Year Project (Intern)</h3>
+          <div class="tl-org">Bestway IT <span>· Tunis, Tunisia</span></div>
+          <ul>
+            <li>Designed and developed a system that monitors and controls IBM FileNet ECM platforms.</li>
+            <li>Built the application with Java, Angular and Node.js.</li>
+          </ul>
+          <div class="chips"><span class="chip">Java</span><span class="chip">Angular</span><span class="chip">Node.js</span><span class="chip">IBM FileNet</span></div>
+        </div>
+      </li>
+
+      <li class="tl-item reveal" data-cat="work">
+        <span class="mk"></span>
+        <div class="tl-card panel">
+          <div class="tl-top"><span class="tl-type">Internship</span><span class="tl-date">Jul 2022 → Aug 2022</span></div>
+          <h3>Web Developer (Intern)</h3>
+          <div class="tl-org">Agence Tunisienne d'Internet (ATI) <span>· Tunis, Tunisia</span></div>
+          <ul><li>Redesigned the <a href="https://www.registre.tn" target="_blank" rel="noopener" style="color:var(--accent)">registre.tn</a> portal and the <a href="https://whois.tn" target="_blank" rel="noopener" style="color:var(--accent)">whois.tn</a> page of the ".tn" Whois service.</li></ul>
+          <div class="chips"><span class="chip">WordPress</span><span class="chip">Web design</span><span class="chip">Remote</span></div>
+        </div>
+      </li>
+
+      <li class="tl-item reveal" data-cat="work">
+        <span class="mk"></span>
+        <div class="tl-card panel">
+          <div class="tl-top"><span class="tl-type">Internship</span><span class="tl-date">Jul 2021 → Aug 2021</span></div>
+          <h3>Web Developer (Observation Internship)</h3>
+          <div class="tl-org">Elite Business <span>· Tunis, Tunisia</span></div>
+        </div>
+      </li>
+
+      <li class="tl-item edu reveal" data-cat="edu">
+        <span class="mk"></span>
+        <div class="tl-card panel">
+          <div class="tl-top"><span class="tl-type">Education</span><span class="tl-date">Oct 2020 → Jun 2023</span></div>
+          <h3>Bachelor's Degree in Software Engineering and Information Systems</h3>
+          <div class="tl-org">Central University <span>· Tunis, Tunisia</span></div>
+        </div>
+      </li>
+
+      <li class="tl-item edu reveal" data-cat="edu">
+        <span class="mk"></span>
+        <div class="tl-card panel">
+          <div class="tl-top"><span class="tl-type">Education</span><span class="tl-date">2018 → 2019</span></div>
+          <h3>Baccalaureate in Computer Science</h3>
+          <div class="tl-org">Montfleury High School <span>· Tunis, Tunisia</span></div>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="bar"></div>
+      <span class="label">selected projects</span>
+      <h2 class="h2">What I've been building</h2>
+      <p class="lede">Most of my recent work is in private repositories, so there's no code to link. Open a card to see how each system works.</p>
+    </div>
+
+    <div class="tabs reveal" role="group" aria-label="Filter projects" data-filter-group="projects">
+      <button class="tab" aria-pressed="true" data-f="all">All</button>
+      <button class="tab" aria-pressed="false" data-f="agentic">Agentic AI</button>
+      <button class="tab" aria-pressed="false" data-f="data">Data &amp; BI</button>
+      <button class="tab" aria-pressed="false" data-f="automation">Automation</button>
+      <button class="tab" aria-pressed="false" data-f="web">Web &amp; apps</button>
+      <button class="tab" aria-pressed="false" data-f="academic">Academic</button>
+    </div>
+
+    <div class="feat-grid" id="featured">
+      <article class="p-card panel reveal" data-cat="agentic" data-id="generator">
+        <div class="p-flow" data-flow="generator" aria-hidden="true"></div>
+        <div class="p-body">
+          <div class="p-meta"><span class="p-tag">Agentic AI</span><span class="p-lock"><svg><use href="#i-lock"/></svg>Private</span></div>
+          <h3>AI Form &amp; Document Generator</h3>
+          <p class="p-sub">multi-agent generation service</p>
+          <p class="p-desc">Turns a plain-language request into a ready-to-use form, audit checklist, document or action plan. It only uses components the user's account allows, and every answer is validated against a JSON schema built for that request.</p>
+          <p class="p-key"><span class="dia-b"></span>A small model routes the request and a larger one generates the output, which streams in live with prompt caching.</p>
+          <div class="p-foot"><hr class="divider"><div class="p-foot-row"><span class="p-stack">.NET 10, C#, Claude API, structured outputs, SSE</span><button class="p-more" data-open="generator">Details <svg width="14" height="14"><use href="#i-arrow"/></svg></button></div></div>
+        </div>
+      </article>
+
+      <article class="p-card panel reveal" data-cat="agentic data" data-id="data-agent">
+        <div class="p-flow" data-flow="data-agent" aria-hidden="true"></div>
+        <div class="p-body">
+          <div class="p-meta"><span class="p-tag">Agentic RAG</span><span class="p-lock"><svg><use href="#i-lock"/></svg>Private</span></div>
+          <h3>Conversational Analytics Assistant</h3>
+          <p class="p-sub">agentic RAG over live business data</p>
+          <p class="p-desc">Answers questions on business data in plain language and builds dashboards from the results. A tool-calling agent loop fetches data through MCP servers, asks when a request is unclear, then edits, refreshes or exports dashboards on demand.</p>
+          <p class="p-key"><span class="dia-b"></span>Every tool runs with the user's own permissions, so the agent never sees more than they can.</p>
+          <div class="p-foot"><hr class="divider"><div class="p-foot-row"><span class="p-stack">.NET, LLM tool calling, MCP, streaming</span><button class="p-more" data-open="data-agent">Details <svg width="14" height="14"><use href="#i-arrow"/></svg></button></div></div>
+        </div>
+      </article>
+
+      <article class="p-card panel reveal" data-cat="automation agentic" data-id="matching">
+        <div class="p-flow" data-flow="matching" aria-hidden="true"></div>
+        <div class="p-body">
+          <div class="p-meta"><span class="p-tag">Automation</span><span class="p-lock"><svg><use href="#i-lock"/></svg>Private</span></div>
+          <h3>AI Data Matching API</h3>
+          <p class="p-sub">sync between two independent systems</p>
+          <p class="p-desc">Moves records from one system to another and maps each drop-down value to the target's own vocabulary. Exact, fuzzy and cached matches come first; only then is an LLM asked, and a second, independent LLM pass has to confirm its answer.</p>
+          <p class="p-key"><span class="dia-b"></span>Caching confirmed matches made repeat syncs 5x faster. Personal data is stripped before any LLM call.</p>
+          <div class="p-foot"><hr class="divider"><div class="p-foot-row"><span class="p-stack">ASP.NET Core, SQL Server, LLM APIs, background workers</span><button class="p-more" data-open="matching">Details <svg width="14" height="14"><use href="#i-arrow"/></svg></button></div></div>
+        </div>
+      </article>
+
+      <article class="p-card panel reveal" data-cat="automation" data-id="triage">
+        <div class="p-flow" data-flow="triage" aria-hidden="true"></div>
+        <div class="p-body">
+          <div class="p-meta"><span class="p-tag">Automation</span><span class="p-lock"><svg><use href="#i-lock"/></svg>Private</span></div>
+          <h3>Mailbox Classification System</h3>
+          <p class="p-sub">LLM classification, human in the loop</p>
+          <p class="p-desc">Reads shared Outlook mailboxes through Microsoft Graph and summarises, classifies and prioritises every email. Confidence thresholds decide if a mail is handled automatically, checked by a person, or answered with a request for missing details.</p>
+          <p class="p-key"><span class="dia-b"></span>Each case gets an SLA-based priority and goes through a five-step workflow, with audit logs.</p>
+          <div class="p-foot"><hr class="divider"><div class="p-foot-row"><span class="p-stack">Flask, SQLAlchemy, htmx, Alpine.js, MSAL, pytest</span><button class="p-more" data-open="triage">Details <svg width="14" height="14"><use href="#i-arrow"/></svg></button></div></div>
+        </div>
+      </article>
+
+      <article class="p-card panel reveal" data-cat="data agentic" data-id="quality">
+        <div class="p-flow" data-flow="quality" aria-hidden="true"></div>
+        <div class="p-body">
+          <div class="p-meta"><span class="p-tag">Data &amp; BI</span><span class="p-lock"><svg><use href="#i-lock"/></svg>Private</span></div>
+          <h3>Automated Data Quality Platform</h3>
+          <p class="p-sub">AI engineering internship, 2026</p>
+          <p class="p-desc">AI agents profile incoming data, flag missing values and remove duplicates. A LangChain chatbot turns plain-language questions into SQL on PostgreSQL so non-technical users can explore the data, and the results feed Power BI dashboards.</p>
+          <p class="p-key"><span class="dia-b"></span>Cleaning, quality checks and reporting all run automatically.</p>
+          <div class="p-foot"><hr class="divider"><div class="p-foot-row"><span class="p-stack">Python, LangChain, PostgreSQL, Power BI, RAG</span><button class="p-more" data-open="quality">Details <svg width="14" height="14"><use href="#i-arrow"/></svg></button></div></div>
+        </div>
+      </article>
+
+      <article class="p-card panel reveal" data-cat="data automation" data-id="migration">
+        <div class="p-flow" data-flow="migration" aria-hidden="true"></div>
+        <div class="p-body">
+          <div class="p-meta"><span class="p-tag">Data</span><span class="p-lock"><svg><use href="#i-lock"/></svg>Private</span></div>
+          <h3>Data Migration &amp; Cleansing Tool</h3>
+          <p class="p-sub">rule-based cleansing of personal data</p>
+          <p class="p-desc">Audits a legacy export and turns each business decision into a declarative transformation rule with a before-and-after preview. It generates import-ready files with a log of every change, then re-audits the output to catch side effects.</p>
+          <p class="p-key"><span class="dia-b"></span>Each migration applies thousands of fixes automatically, and everything is processed on-premise.</p>
+          <div class="p-foot"><hr class="divider"><div class="p-foot-row"><span class="p-stack">Python, openpyxl, calamine, local web UI</span><button class="p-more" data-open="migration">Details <svg width="14" height="14"><use href="#i-arrow"/></svg></button></div></div>
+        </div>
+      </article>
+    </div>
+
+    <details class="also panel reveal" data-cat="agentic">
+      <summary>Smaller projects <span class="pm">+</span></summary>
+      <ul>
+        <li><span class="dia-b"></span><div><b>Clarifying-question agent.</b> Before generating, asks only the questions whose answer changes the result, refuses off-topic requests and prompt injection, and validates what end users submit.</div></li>
+        <li><span class="dia-b"></span><div><b>LLM translation layer.</b> Translates user-written text when it's saved and caches every translation, so a text is only translated once.</div></li>
+        <li><span class="dia-b"></span><div><b>Streaming AI interfaces in Angular.</b> Front-end components in an Nx monorepo that render LLM output while it's being generated.</div></li>
+        <li><span class="dia-b"></span><div><b>Agent skills with evaluation suites.</b> Reusable skills for LLM agents, each with graded test cases that check the agent's answers.</div></li>
+        <li><span class="dia-b"></span><div><b>Product videos as code.</b> Walkthrough videos written in React with Remotion, so text and timing can be changed and re-rendered.</div></li>
+      </ul>
+    </details>
+
+    <div class="sub-head reveal">
+      <div><h3>Earlier projects &amp; open code</h3><p>Public repositories on GitHub and academic projects from my engineering studies.</p></div>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/Yassine-Hzemi" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg>All repositories</a>
+    </div>
+
+    <div class="repo-grid" id="repos">
+      <article class="r-card panel reveal" data-cat="web">
+        <div class="r-top"><span class="r-kind"><svg><use href="#i-github"/></svg><span class="nm">ApplicationWebPFE</span></span><span class="r-year">2023</span></div>
+        <h4>FileNet Monitoring Dashboard</h4>
+        <p>Web dashboard that monitors and controls IBM FileNet ECM servers (final-year project at Bestway IT).</p>
+        <div class="r-foot"><span class="p-stack">Angular, Node.js, Express, MySQL</span><a class="r-link" href="https://github.com/Yassine-Hzemi/ApplicationWebPFE" target="_blank" rel="noopener">Code <svg><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="r-card panel reveal" data-cat="web">
+        <div class="r-top"><span class="r-kind"><svg><use href="#i-github"/></svg><span class="nm">AppLogicielPFE</span></span><span class="r-year">2023</span></div>
+        <h4>FileNet Data Collector</h4>
+        <p>Collector that reads FileNet object stores and storage areas and feeds the dashboard.</p>
+        <div class="r-foot"><span class="p-stack">Java, FileNet Content Engine API, JDBC</span><a class="r-link" href="https://github.com/Yassine-Hzemi/AppLogicielPFE" target="_blank" rel="noopener">Code <svg><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="r-card panel reveal" data-cat="web">
+        <div class="r-top"><span class="r-kind"><svg><use href="#i-github"/></svg><span class="nm">Tunisian-Insurance-Mobile-App</span></span></div>
+        <h4>Insurance Mobile App</h4>
+        <p>Android app to manage insurance clients and contracts.</p>
+        <div class="r-foot"><span class="p-stack">Java, Android, SQLite</span><a class="r-link" href="https://github.com/Yassine-Hzemi/Tunisian-Insurance-Mobile-App" target="_blank" rel="noopener">Code <svg><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="r-card panel reveal" data-cat="web">
+        <div class="r-top"><span class="r-kind"><svg><use href="#i-github"/></svg><span class="nm">Projet-Banque-ERP</span></span></div>
+        <h4>Banking Web App</h4>
+        <p>Banking web app with login, balance, deposits and withdrawals.</p>
+        <div class="r-foot"><span class="p-stack">PHP, MySQL</span><a class="r-link" href="https://github.com/Yassine-Hzemi/Projet-Banque-ERP" target="_blank" rel="noopener">Code <svg><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="r-card panel reveal" data-cat="academic">
+        <div class="r-top"><span class="r-kind"><svg><use href="#i-github"/></svg><span class="nm">Systeme-d-authentification-et-de-chiffrement</span></span></div>
+        <h4>Authentication &amp; Encryption System</h4>
+        <p>Sign-up and login with password rules, SHA-256 hashing, a dictionary-attack demo and Caesar cipher.</p>
+        <div class="r-foot"><span class="p-stack">Python, Matplotlib</span><a class="r-link" href="https://github.com/Yassine-Hzemi/Systeme-d-authentification-et-de-chiffrement" target="_blank" rel="noopener">Code <svg><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="r-card panel reveal" data-cat="academic">
+        <div class="r-top"><span class="r-kind"><svg><use href="#i-github"/></svg><span class="nm">piscine-go-honoris</span></span></div>
+        <h4>Piscine Go · Honoris</h4>
+        <p>About 130 Go and shell exercises from the Honoris piscine bootcamp: strings, recursion, linked lists, binary trees.</p>
+        <div class="r-foot"><span class="p-stack">Go, Shell</span><a class="r-link" href="https://github.com/Yassine-Hzemi/piscine-go-honoris" target="_blank" rel="noopener">Code <svg><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="r-card panel reveal" data-cat="academic">
+        <div class="r-top"><span class="r-kind"><svg><use href="#i-github"/></svg><span class="nm">bibliotheque-Virtuelle-JAVA</span></span><span class="r-year">2021-22</span></div>
+        <h4>Virtual Library Management</h4>
+        <p>Object-oriented Java model of a virtual library of books, CDs and DVDs, designed with Scrum, JIRA, UML and Microsoft Project.</p>
+        <div class="r-foot"><span class="p-stack">Java, UML, Scrum</span><a class="r-link" href="https://github.com/Yassine-Hzemi/bibliotheque-Virtuelle-JAVA" target="_blank" rel="noopener">Code <svg><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="r-card panel reveal" data-cat="academic">
+        <div class="r-top"><span class="r-kind"><svg><use href="#i-github"/></svg><span class="nm">Techniques-d-indexation-et-recherche-multimedia</span></span></div>
+        <h4>Multimedia Indexing &amp; Search</h4>
+        <p>Text indexing: tokenisation, stop-word removal and bag-of-words.</p>
+        <div class="r-foot"><span class="p-stack">MATLAB</span><a class="r-link" href="https://github.com/Yassine-Hzemi/Techniques-d-indexation-et-recherche-multimedia" target="_blank" rel="noopener">Code <svg><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="r-card panel reveal" data-cat="academic">
+        <div class="r-top"><span class="r-kind"><svg><use href="#i-github"/></svg><span class="nm">Securite-Informatique</span></span></div>
+        <h4>Vigenère Cipher</h4>
+        <p>Vigenère cipher encryption and decryption.</p>
+        <div class="r-foot"><span class="p-stack">C</span><a class="r-link" href="https://github.com/Yassine-Hzemi/Securite-Informatique" target="_blank" rel="noopener">Code <svg><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="r-card panel reveal" data-cat="academic data">
+        <div class="r-top"><span class="r-kind"><svg><use href="#i-book"/></svg><span class="nm">Academic project</span></span><span class="r-year">2023</span></div>
+        <h4>Object Category Classification</h4>
+        <p>A convolutional neural network classifier that sorts the objects of a dataset into their categories.</p>
+        <div class="r-foot"><span class="p-stack">Deep learning, CNN</span></div>
+      </article>
+      <article class="r-card panel reveal" data-cat="academic">
+        <div class="r-top"><span class="r-kind"><svg><use href="#i-book"/></svg><span class="nm">Academic project</span></span><span class="r-year">2023</span></div>
+        <h4>Distributed Application</h4>
+        <p>A distributed application built with Java RMI.</p>
+        <div class="r-foot"><span class="p-stack">Java, RMI</span></div>
+      </article>
+      <article class="r-card panel reveal" data-cat="academic">
+        <div class="r-top"><span class="r-kind"><svg><use href="#i-book"/></svg><span class="nm">Academic project</span></span><span class="r-year">2022</span></div>
+        <h4>Banking Operations Management</h4>
+        <p>A Python desktop application for managing basic banking operations.</p>
+        <div class="r-foot"><span class="p-stack">Python, desktop</span></div>
+      </article>
+    </div>
+    <p class="empty" id="empty">Nothing in this category yet.</p>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section id="certifications">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="bar"></div>
+      <span class="label">licences &amp; certifications</span>
+      <h2 class="h2">Certifications</h2>
+      <p class="lede">Each certificate links to the issuer's verification page.</p>
+    </div>
+    <!-- Each card links to the issuer's own verification page. -->
+    <div class="cert-grid">
+      <article class="cert panel reveal">
+        <div class="cert-top"><span class="cert-logo">DC</span><span class="cert-issuer">DataCamp</span></div>
+        <h3>AI Engineer for Data Scientists Associate</h3>
+        <div class="chips cert-skills"><span class="chip">Data management</span><span class="chip">AI engineering</span></div>
+        <div class="cert-foot"><span class="cert-kind">Issued Mar 2026</span><a class="cert-link" href="https://www.datacamp.com/certificate/AEDS0016982204548" target="_blank" rel="noopener">Verify <svg width="13" height="13"><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="cert panel reveal">
+        <div class="cert-top"><span class="cert-logo">DC</span><span class="cert-issuer">DataCamp</span></div>
+        <h3>Data Scientist Associate</h3>
+        <div class="chips cert-skills"><span class="chip">Python</span><span class="chip">Machine learning</span></div>
+        <div class="cert-foot"><span class="cert-kind">Issued Mar 2026</span><a class="cert-link" href="https://www.datacamp.com/certificate/DSA0016139518290" target="_blank" rel="noopener">Verify <svg width="13" height="13"><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="cert panel reveal">
+        <div class="cert-top"><span class="cert-logo">IBM</span><span class="cert-issuer">Cognitive Class · IBM Developer Skills Network</span></div>
+        <h3>Data Visualization with R</h3>
+        <div class="chips cert-skills"><span class="chip">R</span><span class="chip">Data visualization</span></div>
+        <div class="cert-foot"><span class="cert-kind">Issued May 2022</span><a class="cert-link" href="https://courses.cognitiveclass.ai/certificates/f9ddc1be556a413fbf329cb4705ade5c" target="_blank" rel="noopener">Verify <svg width="13" height="13"><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="cert panel reveal">
+        <div class="cert-top"><span class="cert-logo">IBM</span><span class="cert-issuer">Cognitive Class · IBM Developer Skills Network</span></div>
+        <h3>Machine Learning with R</h3>
+        <div class="chips cert-skills"><span class="chip">R</span><span class="chip">Machine learning</span></div>
+        <div class="cert-foot"><span class="cert-kind">Issued May 2022</span><a class="cert-link" href="https://courses.cognitiveclass.ai/certificates/12e30803f21142279e312bed06272eba" target="_blank" rel="noopener">Verify <svg width="13" height="13"><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="cert panel reveal">
+        <div class="cert-top"><span class="cert-logo">HU</span><span class="cert-issuer">Honoris United Universities</span></div>
+        <h3>21st Century Skills Certificate</h3>
+        <div class="chips cert-skills"><span class="chip">Design thinking</span><span class="chip">Behavioral intelligence</span></div>
+        <div class="cert-foot"><span class="cert-kind">Issued Apr 2022</span><a class="cert-link" href="https://certificate.bcdiploma.com/check/7A2CC6A6D98267047BE398AF2FCAB9D12DC8D7B9315A4132B6B281BC8F88F2C8dnhmZ2pRVUIrdlFBUmpFNW1EdFBRd1FFV2U4elF0VnNUWmhtYnVid1BWM29XQ3NN" target="_blank" rel="noopener">Verify <svg width="13" height="13"><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="cert panel reveal">
+        <div class="cert-top"><span class="cert-logo">IBM</span><span class="cert-issuer">Cognitive Class · IBM Developer Skills Network</span></div>
+        <h3>R for Data Science</h3>
+        <div class="chips cert-skills"><span class="chip">R</span><span class="chip">Statistical analysis</span></div>
+        <div class="cert-foot"><span class="cert-kind">Issued Feb 2022</span><a class="cert-link" href="https://courses.cognitiveclass.ai/certificates/d8e7a103d97f4cd5b89bf6d711a01762" target="_blank" rel="noopener">Verify <svg width="13" height="13"><use href="#i-ext"/></svg></a></div>
+      </article>
+      <article class="cert panel reveal">
+        <div class="cert-top"><span class="cert-logo">01</span><span class="cert-issuer">01Edu · Honoris Online Academy</span></div>
+        <h3>Go Piscine</h3>
+        <div class="chips cert-skills"><span class="chip">Go</span><span class="chip">Team leadership</span></div>
+        <div class="cert-foot"><span class="cert-kind">Issued Nov 2020</span><a class="cert-link" href="https://certificate.bcdiploma.com/check/1361A09F939D80EF62D8B51349C8624F89452B417887AFADF26064538C57E74FaWkvOW1SUTFOSkhXaVlxZWEvNldFTlMrTjljWko4SjlXYjV4TmJ5MERUa1phSVpK" target="_blank" rel="noopener">Verify <svg width="13" height="13"><use href="#i-ext"/></svg></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HIRE ME (contact) ============ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="bar"></div>
+      <span class="label">hire me</span>
+      <h2 class="h2">Available for freelance projects</h2>
+      <p class="lede">I work with companies that want AI to do real work on their own data. I've built multi-agent systems, RAG assistants and data platforms that run in production, and I can take your project from a first prototype to a system your team uses.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc panel reveal">
+        <div class="ico"><svg><use href="#i-cpu"/></svg></div>
+        <h3>AI assistants on your data</h3>
+        <p>Chat and search over your documents and databases. Answers come from your data, and each user only sees what they're allowed to.</p>
+      </article>
+      <article class="svc panel reveal">
+        <div class="ico"><svg><use href="#i-tool"/></svg></div>
+        <h3>Agents that automate work</h3>
+        <p>Agents that draft documents, fill in forms or sort incoming email, with a person checking the cases the model isn't sure about.</p>
+      </article>
+      <article class="svc panel reveal">
+        <div class="ico"><svg><use href="#i-db"/></svg></div>
+        <h3>Data pipelines and dashboards</h3>
+        <p>Data cleaning, quality checks and Power BI reporting that run without manual steps.</p>
+      </article>
+      <article class="svc panel reveal">
+        <div class="ico"><svg><use href="#i-code"/></svg></div>
+        <h3>LLM features in your app</h3>
+        <p>LLM features added to an existing .NET, Python or web application, with typed outputs, tests and prompt caching to keep costs down.</p>
+      </article>
+    </div>
+    <div class="contact-grid">
+      <div class="c-info panel hud reveal">
+        <div class="c-row">
+          <span class="ic"><svg><use href="#i-mail"/></svg></span>
+          <div><small>Email</small><a href="mailto:Hzemi.Yassine@outlook.com" id="email">Hzemi.Yassine@outlook.com</a></div>
+          <button class="copy" data-copy="Hzemi.Yassine@outlook.com" aria-label="Copy email address"><svg><use href="#i-copy"/></svg></button>
+        </div>
+        <div class="c-row">
+          <span class="ic"><svg><use href="#i-phone"/></svg></span>
+          <div><small>Phone</small><a href="tel:+21650087856">+216 50 087 856</a></div>
+          <button class="copy" data-copy="+21650087856" aria-label="Copy phone number"><svg><use href="#i-copy"/></svg></button>
+        </div>
+        <div class="c-row">
+          <span class="ic"><svg><use href="#i-linkedin"/></svg></span>
+          <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/yassine-hzemi/" target="_blank" rel="noopener">in/yassine-hzemi</a></div>
+          <span></span>
+        </div>
+        <div class="c-row">
+          <span class="ic"><svg><use href="#i-pin"/></svg></span>
+          <div><small>Location</small><span class="v">Tunis, Tunisia</span></div>
+          <span></span>
+        </div>
+        <div class="c-qr">
+          <span class="label">scan &amp; connect</span>
+          <div class="qr-row">
+            <a class="qr-tile" href="https://www.linkedin.com/in/yassine-hzemi/" target="_blank" rel="noopener">
+              <img src="assets/img/qr-linkedin.svg" width="130" height="130" alt="QR code linking to Yassine Hzemi's LinkedIn profile">
+              <span class="qr-txt"><b><svg><use href="#i-linkedin"/></svg>LinkedIn</b><small>Scan or click to open</small></span>
+            </a>
+            <a class="qr-tile" href="https://github.com/Yassine-Hzemi" target="_blank" rel="noopener">
+              <img src="assets/img/qr-github.svg" width="130" height="130" alt="QR code linking to Yassine Hzemi's GitHub profile">
+              <span class="qr-txt"><b><svg><use href="#i-github"/></svg>GitHub</b><small>Scan or click to open</small></span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Messages are delivered by Formspree (data-endpoint). If you remove data-endpoint,
+           the form falls back to opening the visitor's email app. -->
+      <form class="form panel reveal" id="contact-form" data-endpoint="https://formspree.io/f/xaejqayq" data-to="Hzemi.Yassine@outlook.com" novalidate>
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" required></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required></div>
+        <div class="field full"><label for="f-subject">Subject</label><input id="f-subject" name="subject" type="text" placeholder="What do you need built?"></div>
+        <div class="field full grow"><label for="f-msg">Message</label><textarea id="f-msg" name="message" placeholder="What are you trying to build, and by when?" required></textarea></div>
+        <div class="form-foot">
+          <span class="form-note">Messages go straight to my inbox.</span>
+          <button class="btn btn-primary" type="submit">Send message <svg><use href="#i-send"/></svg></button>
+        </div>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<!-- Reviews are stored in Supabase. Visitors can only add reviews (approved = false);
+     the page only shows rows you have marked approved in the Supabase table editor. -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="bar"></div>
+      <span class="label">reviews</span>
+      <h2 class="h2">What people say</h2>
+      <p class="lede">Reviews from people I've worked with.</p>
+    </div>
+    <div class="reviews-grid" id="reviews-app" data-supabase-url="https://dsgteoenegwzppuscwes.supabase.co" data-supabase-key="sb_publishable_JhFu6hlXka486x6Vajz2fQ_A9zg0prN" data-notify="https://formspree.io/f/xaejqayq">
+      <div class="reviews-col reveal">
+        <div class="rv-summary panel" id="rv-summary" hidden>
+          <b id="rv-avg">5.0</b>
+          <div><span class="rv-stars" id="rv-avg-stars"></span><span class="rv-count" id="rv-count"></span></div>
+        </div>
+        <div class="rv-list" id="rv-list"></div>
+        <button class="btn btn-ghost btn-sm rv-more" id="rv-more" type="button" hidden>Show all reviews</button>
+        <div class="rv-empty panel" id="rv-empty">
+          <span class="rv-stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+          <h3>No reviews yet</h3>
+          <p>If we've worked together, you can write the first one.</p>
+        </div>
+      </div>
+
+      <form class="rv-form panel hud reveal" id="review-form" novalidate>
+        <h3>Leave a review</h3>
+        <p class="rv-intro">Worked with me? I'd like to hear how it went.</p>
+        <div class="field"><label for="rv-name">Your name</label><input id="rv-name" name="name" type="text" maxlength="80" autocomplete="name" placeholder="Jane Smith" required></div>
+        <div class="field"><label for="rv-role">Role / company <span class="opt">(optional)</span></label><input id="rv-role" name="role" type="text" maxlength="120" autocomplete="organization-title" placeholder="CTO at Acme"></div>
+        <fieldset class="field rv-rating">
+          <legend>Rating</legend>
+          <div class="stars">
+            <input type="radio" id="rv-r5" name="rating" value="5"><label for="rv-r5" title="5 stars"><span class="sr-only">5 stars</span><svg><use href="#i-star"/></svg></label>
+            <input type="radio" id="rv-r4" name="rating" value="4"><label for="rv-r4" title="4 stars"><span class="sr-only">4 stars</span><svg><use href="#i-star"/></svg></label>
+            <input type="radio" id="rv-r3" name="rating" value="3"><label for="rv-r3" title="3 stars"><span class="sr-only">3 stars</span><svg><use href="#i-star"/></svg></label>
+            <input type="radio" id="rv-r2" name="rating" value="2"><label for="rv-r2" title="2 stars"><span class="sr-only">2 stars</span><svg><use href="#i-star"/></svg></label>
+            <input type="radio" id="rv-r1" name="rating" value="1"><label for="rv-r1" title="1 star"><span class="sr-only">1 star</span><svg><use href="#i-star"/></svg></label>
+          </div>
+        </fieldset>
+        <div class="field"><label for="rv-msg">Your review</label><textarea id="rv-msg" name="message" maxlength="1000" placeholder="What was it like to work together?" required></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="rv-web">Website</label><input id="rv-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <button class="btn btn-primary" type="submit"><svg><use href="#i-star"/></svg>Submit review</button>
+        <p class="form-status" id="rv-status" role="status" aria-live="polite"></p>
+        <p class="rv-note">Reviews show up here after I approve them.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="f-row">
+      <a href="#top" class="logo"><span class="dia"></span>Yassine Hzemi</a>
+      <ul class="f-links">
+        <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#approach">Approach</a></li><li><a href="#journey">Journey</a></li><li><a href="#projects">Projects</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#contact">Hire me</a></li><li><a href="#reviews">Reviews</a></li>
+      </ul>
+      <div class="f-social">
+        <a href="https://www.linkedin.com/in/yassine-hzemi/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg></a>
+        <a href="https://github.com/Yassine-Hzemi" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github"/></svg></a>
+        <a href="mailto:Hzemi.Yassine@outlook.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span id="year">2026</span> Yassine Hzemi · designed &amp; built in Tunis</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="to-top" aria-label="Back to top"><svg><use href="#i-up"/></svg></button>
+
+<!-- Project details modal -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-bg" data-close></div>
+  <div class="modal-box hud" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <button class="modal-x" data-close aria-label="Close">×</button>
+    <div class="p-flow" id="m-flow" aria-hidden="true"></div>
+    <div class="modal-in">
+      <div class="p-meta" id="m-meta"></div>
+      <h3 id="m-title"></h3>
+      <p class="p-sub" id="m-sub"></p>
+      <p class="p-desc" id="m-desc"></p>
+      <h4>how it works</h4>
+      <ul id="m-how"></ul>
+      <h4>tech stack</h4>
+      <div class="chips" id="m-stack"></div>
+      <p class="modal-note"><b>Private repository.</b> The code is private, so there's nothing public to link. I'm happy to walk through the architecture on a call.</p>
+      <div class="modal-nav">
+        <button class="btn btn-ghost btn-sm" id="m-prev">‹ Previous</button>
+        <button class="btn btn-ghost btn-sm" id="m-next">Next ›</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/main.js?v=2026-12-11a" defer></script>
+</body>
+</html>

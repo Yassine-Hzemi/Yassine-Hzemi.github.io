@@ -1,0 +1,17 @@
+# Supabase pauses free projects that get too few database requests in a week.
+# This job reads from the reviews table six times a day so the database stays awake.
+name: Keep Supabase awake
+
+on:
+  schedule:
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read from the reviews table
+        run: |
+          curl -fsS --retry 3 "https://dsgteoenegwzppuscwes.supabase.co/rest/v1/reviews?select=id&limit=1" \
+            -H "apikey: sb_publishable_JhFu6hlXka486x6Vajz2fQ_A9zg0prN" > /dev/null
